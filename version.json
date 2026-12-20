@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "date": "1405/09/30",
-  "notes": "رفع خطای تایپ نام مشتری در ثبت پرداخت و چک • امکان تغییر و ذخیره شماره قبض در فرم چک • ذخیره آستانههای هشدار بدون محدودیت ترتیب • جلوگیری از پر شدن خودکار تاریخ تحویل چک هنگام ثبت پرداخت با روش چک",
-  "url": "https://raw.githubusercontent.com/NeginEm98/sardkhane-saba-updates/main/releases/1.0.8/SardkhanehSaba.exe"
+  "notes": "جلوگیری از ثبت خودکار چک هنگام ثبت پرداخت (چک توسط مشتری ثبت میشود) • اتصال چک دستی به قبض و پرداخت • کارت حساب مشتری در سه ستون: اطلاعات تناژی، هزینهها، وضعیت تسویه و مجوز خروج بار • رفع خطای باز نشدن فرم تنظیم آستانه هشدار و ذخیره نشدن آن",
+  "url": "https://raw.githubusercontent.com/NeginEm98/sardkhane-saba-updates/main/releases/1.0.9/SardkhanehSaba.exe"
 }
